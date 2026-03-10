@@ -16,7 +16,7 @@ Funciones principales:
 - Crear, consultar, actualizar y eliminar **tópicos**
 - Responder a discusiones dentro de un tópico
 - Gestionar **usuarios y autenticación con JWT**
-- Sistema de **roles** (USER, MODERATOR, ADMIN)
+- Sistema de **roles** (USUARIO, MODERADOR, ADMIN)
 - Administración de **cursos y categorías**
 - Control de permisos para proteger contenido
 - Paginación y filtrado de resultados
@@ -25,9 +25,6 @@ Funciones principales:
 ---
 
 ## 📊 Estado del Proyecto
-
-**Versión:** v0.0.1-SNAPSHOT  
-**Estado:** En desarrollo
 
 ### Funcionalidades implementadas
 
