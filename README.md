@@ -84,14 +84,14 @@ Funciones principales:
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/forohub-api.git
-cd forohub-api
+git clone [https://github.com/tu-usuario/forohub-api.git](https://github.com/gmarcialj/ChallengeForoHub.git)
+cd ChallengeForoHub
 ```
 
 ### 2. Crear base de datos
 
 ```sql
-CREATE DATABASE forohub_api;
+CREATE DATABASE foro;
 ```
 
 ### 3. Configurar conexión
@@ -103,7 +103,7 @@ src/main/resources/application.properties
 ```
 
 ```properties
-spring.datasource.url=jdbc:mysql://localhost/forohub_api
+spring.datasource.url=jdbc:mysql://localhost/foro
 spring.datasource.username=tu_usuario
 spring.datasource.password=tu_password
 
