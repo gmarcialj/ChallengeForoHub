@@ -1,0 +1,1 @@
+ALTER TABLE usuarios ALTER COLUMN activo SET DEFAULT 1;
